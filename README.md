@@ -26,6 +26,7 @@
 <img height="60" width="60" src="https://raw.githubusercontent.com/isocpp/logos/master/cpp_logo.png" />
 <img height="60" width="60" src="https://img.icons8.com/color/1200/apache-spark.jpg" />
 <img height="60" width="60" src="https://cdn.imgbin.com/14/18/14/imgbin-postgresql-logo-computer-software-database-open-source-s-L4gjg5tN6hckcXVxmFak1gFhu.jpg" />
+<img height="60" width="60" src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" />
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
