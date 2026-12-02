@@ -24,7 +24,7 @@
 <img height="60" width="60" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" />
 <img height="60" width="60" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTroU91FLk1e5CTmveZCstER9A-qLpJGNtZvA&s" />
 <img height="60" width="60" src="https://raw.githubusercontent.com/isocpp/logos/master/cpp_logo.png" />
-<img height="60" width="60" src="https://www.cdnlogo.com/logos/m/21/microsoft-sql-server.svg" />
+<img height="60" width="60" src="https://www.techzine.eu/wp-content/uploads/2022/09/1768.sql_logo-768x461.jpg" />
 <img height="60" width="60" src="https://img.icons8.com/color/1200/apache-spark.jpg" />
 <img height="60" width="60" src="https://cdn.imgbin.com/14/18/14/imgbin-postgresql-logo-computer-software-database-open-source-s-L4gjg5tN6hckcXVxmFak1gFhu.jpg" />
 </p>
