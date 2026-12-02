@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi 👋, I'm Lam Thien Phuc</h1>
 
- 🌱 I’m specialize in **Data Science, Data Engineering, Business Intelligence, Machine Learning, Deep Learning, CAG, Cloud & Containerization, Solution Architect, Quantum Physics**
+ 🌱 Specialize in **Data Science, Data Engineering, Business Intelligence, Machine Learning, Deep Learning, CAG, Cloud & Containerization, Solution Architect, Quantum Physics**
 
  💬 Ask me about **Data & Science - ETL/ELT process - Data Science - Math - Biology - Physics**
 
