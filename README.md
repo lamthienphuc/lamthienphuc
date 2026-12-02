@@ -3,9 +3,8 @@
 <img src="github.gif" width="100"/>
 
 <h1 align="center">Hi 👋, I'm Lam Thien Phuc</h1>
-<h3 align="center">a senior student majoring in data science from Ho Chi Minh city, Viet Nam</h3>
 
- 🌱 I’m currently learning **Data Science, Data Engineering, Business Intelligence, Machine Learning, Deep Learning, CAG, Cloud & Containerization**
+ 🌱 I’m specialize in **Data Science, Data Engineering, Business Intelligence, Machine Learning, Deep Learning, CAG, Cloud & Containerization, Solution Architect, Quantum Physics**
 
  💬 Ask me about **Data & Science - ETL/ELT process - Data Science - Math - Biology - Physics**
 
